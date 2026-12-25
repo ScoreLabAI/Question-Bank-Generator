@@ -3379,3 +3379,6 @@ All 5 surviving, critique-passed drafts were sent to one batched Calibrator call
 
 ## Run 372 - 2026-12-24 (scheduled)
 - Bank complete, no pending cells (2026-12-24). All 90 tracker cells are at target. No generation was done.
+
+## Run 373 - 2026-12-25 (scheduled)
+- Bank complete, no pending cells (2026-12-25). All 90 tracker cells are at target. No generation was done.
